@@ -1,7 +1,26 @@
 {
- "updated": "2026-11-28",
- "count": 143,
+ "updated": "2026-11-29",
+ "count": 144,
  "episodes": [
+  {
+   "no": 149,
+   "title": "行李架的背包",
+   "keywords": "民航法第91條・無過失責任・慰撫金",
+   "hook": "飛機已經降落。座位上方的行李架裡，另一位乘客的背包掉下來，砸在頭上。",
+   "takeaways": [
+    "本案乘客在機上被掉落的背包砸傷，法院依民航法第91條第1項認定航空公司要賠",
+    "本案航空公司主張頸椎是舊傷，卷內沒有事故前因頸椎就醫的紀錄，把頸椎傷勢算進事故",
+    "本案能請求的醫療費，以乘客自己實際付出、而且和傷勢有關的費用為限"
+   ],
+   "case": "臺灣高等法院 115 年度消上易字第 20 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2C115%2C%E6%B6%88%E4%B8%8A%E6%98%93%2C20%2C20260923%2C1",
+   "line": "生活與程序",
+   "date": "2026-11-29",
+   "img": "img/149.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122133524085373029",
+   "ig": "https://www.instagram.com/p/DgU9b_5k4h_/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/DgU9dezCRiz"
+  },
   {
    "no": 148,
    "title": "繼承的房子一個人出租",
