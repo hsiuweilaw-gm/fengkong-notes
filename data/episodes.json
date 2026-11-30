@@ -1,7 +1,26 @@
 {
- "updated": "2026-11-29",
- "count": 144,
+ "updated": "2026-11-30",
+ "count": 145,
  "episodes": [
+  {
+   "no": 150,
+   "title": "加護病房外簽下的贈與協議",
+   "keywords": "民法第408條第2項・道德上義務・身故保險金",
+   "hook": "父親在加護病房。父親的配偶走進病房問：那張保單的身故保險金，要給女兒嗎？父親點頭。",
+   "takeaways": [
+    "本案受益人在加護病房答應配偶的遺願，隨即簽下協議，法院認定是履行道德上義務的贈與，事後不能撤銷",
+    "本案受益人事後主張的交換條件，法院回到簽協議那一刻去查",
+    "本案受益人要給付30萬3,465元；遲延利息依民法第409條第2項改判駁回"
+   ],
+   "case": "臺灣臺中地方法院 114 年度簡上字第 221 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2C114%2C%E7%B0%A1%E4%B8%8A%2C221%2C20251128%2C1",
+   "line": "保險理賠",
+   "date": "2026-11-30",
+   "img": "img/150.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122133682041373029",
+   "ig": "https://www.instagram.com/p/DgXiWaiDzoS/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/DgXiYlEiWCO"
+  },
   {
    "no": 149,
    "title": "行李架的背包",
