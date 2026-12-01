@@ -1,7 +1,26 @@
 {
- "updated": "2026-11-30",
- "count": 145,
+ "updated": "2026-12-01",
+ "count": 146,
  "episodes": [
+  {
+   "no": 151,
+   "title": "勞保老年給付存進一般帳戶，九個月後被扣",
+   "keywords": "強制執行・社會保險給付・專戶",
+   "hook": "勞保老年給付40萬4,290元，撥進了帳戶。九個月後，這個帳戶被法院扣押。",
+   "takeaways": [
+    "本案法院認為，三部法律保護權利人還沒領到的請領權利",
+    "本案帳戶沒有申請成專戶，判決引用的專戶規定用不上",
+    "本案債務人主張生活必需，法院翻帳戶流水來判斷"
+   ],
+   "case": "臺灣高等法院 115 年度上易字第 652 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2C115%2C%E4%B8%8A%E6%98%93%2C652%2C20260922%2C1",
+   "line": "保險理賠",
+   "date": "2026-12-01",
+   "img": "img/151.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122133819735373029",
+   "ig": "https://www.instagram.com/p/DgaHGN3j8AY/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/DgaHHqUibNB"
+  },
   {
    "no": 150,
    "title": "加護病房外簽下的贈與協議",
