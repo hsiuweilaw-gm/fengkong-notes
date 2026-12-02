@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-01",
- "count": 146,
+ "updated": "2026-12-02",
+ "count": 147,
  "episodes": [
+  {
+   "no": 152,
+   "title": "潑出去的那桶水",
+   "keywords": "僱用人責任・來幫忙的人算不算受僱人・與有過失",
+   "hook": "清晨6點40分，市場一個家禽攤位前，有人從泡雞肉的水桶舀水，往走道潑灑清潔。不久，一位路人轉進走道，走了大約1秒，右腳一滑，頭部撞地。",
+   "takeaways": [
+    "本案潑水的人自述到攤位幫忙已有4、5年，法院認定屬於民法第188條的受僱人，攤商要連帶賠",
+    "本案法院勘驗監視器，路人滑倒前走速正常，不認定路人與有過失",
+    "本案潑水的人知道水桶泡過雞肉，法院認為本應注意水中可能含有油脂"
+   ],
+   "case": "臺灣高等法院 115 年度消上易字第 4 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2C115%2C%E6%B6%88%E4%B8%8A%E6%98%93%2C4%2C20260812%2C1",
+   "line": "生活與程序",
+   "date": "2026-12-02",
+   "img": "img/152.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122133957921373029",
+   "ig": "https://www.instagram.com/p/Dgcr6Ikk2z9/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/Dgcr7pdCYiG"
+  },
   {
    "no": 151,
    "title": "勞保老年給付存進一般帳戶，九個月後被扣",
