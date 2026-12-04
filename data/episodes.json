@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-03",
- "count": 148,
+ "updated": "2026-12-04",
+ "count": 149,
  "episodes": [
+  {
+   "no": 154,
+   "title": "判決一下來，13張保單改到孩子名下",
+   "keywords": "民法第244條・變更要保人・保險法第123條之1",
+   "hook": "112年11月30日，法院判決要賠。14天後，第一張保單的要保人改成子女；到12月29日，13張保單全部改完。",
+   "takeaways": [
+    "判決一下來就改名。",
+    "家屬認為這是脫產。",
+    "要保人說：薪水被扣，繳不起保費。"
+   ],
+   "case": "臺灣橋頭地方法院 114 年度簡上字第 94 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=CTDV%2C114%2C%E7%B0%A1%E4%B8%8A%2C94%2C20251230%2C1",
+   "line": "家長與孩子",
+   "date": "2026-12-04",
+   "img": "img/154.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122134216503373029",
+   "ig": "https://www.instagram.com/p/Dgh1aPSk9T5/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/Dgh1b5PiYsL"
+  },
   {
    "no": 153,
    "title": "伸手阻止之前",
