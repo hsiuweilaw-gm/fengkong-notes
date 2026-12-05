@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-04",
- "count": 149,
+ "updated": "2026-12-05",
+ "count": 150,
  "episodes": [
+  {
+   "no": 155,
+   "title": "副理被調回工廠、少了主管加給",
+   "keywords": "調職五原則・終止事由追加",
+   "hook": "當了不到一年的副理，公司組織調整，職位被調回工廠，改任非主管職。每月1萬元的管理加給，從此沒有了。",
+   "takeaways": [
+    "本案少了1萬元主管加給，法院把調職前後的工作內容放在一起比",
+    "本案法院用264人的組織調整公告、14年的工廠經歷，認定調職有必要性",
+    "本案事後補上的終止理由，法院不採"
+   ],
+   "case": "臺灣高等法院臺南分院 115 年度勞上易字第 13 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNHV%2C115%2C%E5%8B%9E%E4%B8%8A%E6%98%93%2C13%2C20260729%2C1",
+   "line": "生活與程序",
+   "date": "2026-12-05",
+   "img": "img/155.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122134365627373029",
+   "ig": "https://www.instagram.com/p/DgkaS-Yk2_E/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/DgkaUUmiRaH"
+  },
   {
    "no": 154,
    "title": "判決一下來，13張保單改到孩子名下",
