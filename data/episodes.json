@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-05",
- "count": 150,
+ "updated": "2026-12-06",
+ "count": 151,
  "episodes": [
+  {
+   "no": 156,
+   "title": "貓砂盆的電線",
+   "keywords": "產品責任・寵物家電・承租人失火責任",
+   "hook": "家裡的貓，抓咬破了一台智能貓砂盆的電線。那天傍晚，租屋處起火，另外三戶也跟著受損。",
+   "takeaways": [
+    "本案法院拆開每一項認證，沒有一項針對「防咬」，進口商與經銷商要連帶賠",
+    "本案由所有權人求償，連同三戶鄰居讓與的賠償請求權，法院認定民法第434條不適用",
+    "本案承租人沒替外露的電線做防護，法院認定有過失"
+   ],
+   "case": "臺灣高等法院臺中分院 114 年度上易字第 323 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2C114%2C%E4%B8%8A%E6%98%93%2C323%2C20260923%2C1",
+   "line": "生活與程序",
+   "date": "2026-12-06",
+   "img": "img/156.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122134513515373029",
+   "ig": "https://www.instagram.com/p/Dgm_H4gk2KO/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/Dgm_JWoCbrF"
+  },
   {
    "no": 155,
    "title": "副理被調回工廠、少了主管加給",
