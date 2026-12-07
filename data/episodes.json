@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-06",
- "count": 151,
+ "updated": "2026-12-07",
+ "count": 152,
  "episodes": [
+  {
+   "no": 157,
+   "title": "中風後四個月",
+   "keywords": "重大疾病險附約・腦中風條款「仍遺留」・以本件條款為準",
+   "hook": "中風住院後約四個月，被保險人過世。家屬拿出投保多年的重大疾病險附約，申請50萬元，○○人壽拒賠。",
+   "takeaways": [
+    "本件附約的腦中風條款，要求事故六個月後「仍遺留」列舉的障礙；被保險人未滿六個月過世，法院認定不符給付要件",
+    "本案法院認為條款文字清楚，用不到保險法第54條第2項的有利解釋",
+    "本件保單的分工：身故由壽險主約承擔，重大疾病附約給付存活後留下的障礙"
+   ],
+   "case": "臺灣花蓮地方法院 115 年度保險簡上字第 1 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2C115%2C%E4%BF%9D%E9%9A%AA%E7%B0%A1%E4%B8%8A%2C1%2C20261008%2C2",
+   "line": "保險理賠",
+   "date": "2026-12-07",
+   "img": "img/157.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122134650435373029",
+   "ig": "https://www.instagram.com/p/DgpjzHCk1qw/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/Dgpj0fOCS-u"
+  },
   {
    "no": 156,
    "title": "貓砂盆的電線",
