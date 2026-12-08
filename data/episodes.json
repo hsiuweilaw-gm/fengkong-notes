@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-07",
- "count": 152,
+ "updated": "2026-12-08",
+ "count": 153,
  "episodes": [
+  {
+   "no": 158,
+   "title": "試用期的司機",
+   "keywords": "試用期間終止契約・客觀事實基礎・定期契約",
+   "hook": "下午3點40分，試用期中的復康巴士司機熄火停在路邊，等著接下一位乘客。車尾被一輛小貨車擦撞。",
+   "takeaways": [
+    "本案司機在試用期內被終止契約，法院要求雇主拿出和工作適任性有關的客觀事實",
+    "本案司機事故後6分鐘就在LINE通報，行控中心2分鐘後回覆處理中",
+    "本案契約寫明一年期間，試用期滿不需要再簽一次"
+   ],
+   "case": "臺灣高等法院高雄分院 115 年度勞上易字第 11 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2C115%2C%E5%8B%9E%E4%B8%8A%E6%98%93%2C11%2C20261007%2C1",
+   "line": "生活與程序",
+   "date": "2026-12-08",
+   "img": "img/158.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122134772775373029",
+   "ig": "https://www.instagram.com/p/DgsIqc2n7am/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/DgsIsHWidC0"
+  },
   {
    "no": 157,
    "title": "中風後四個月",
