@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-08",
- "count": 153,
+ "updated": "2026-12-09",
+ "count": 154,
  "episodes": [
+  {
+   "no": 159,
+   "title": "租車的本票",
+   "keywords": "擔保本票・原因關係・舉證責任",
+   "hook": "租一台車，月租2萬元，承租人簽下一張70萬元的本票當擔保。",
+   "takeaways": [
+    "本案雙方都承認本票是擔保租車費用，承租人欠多少由業者舉證",
+    "本案業者沒有提出載有日期的租約、單據與金流，法院不採業者算出的23萬9,289元",
+    "本案承租人在本票裁定後起訴確認債權不存在，一、二審合計確認70萬元全部不存在"
+   ],
+   "case": "臺灣高等法院臺中分院 115 年度上易字第 200 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2C115%2C%E4%B8%8A%E6%98%93%2C200%2C20260729%2C1",
+   "line": "生活與程序",
+   "date": "2026-12-09",
+   "img": "img/159.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122134900755373029",
+   "ig": "https://www.instagram.com/p/DgutdO6k4Nd/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/DgutelsCYFl"
+  },
   {
    "no": 158,
    "title": "試用期的司機",
