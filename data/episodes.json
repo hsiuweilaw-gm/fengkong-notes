@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-09",
- "count": 154,
+ "updated": "2026-12-10",
+ "count": 155,
  "episodes": [
+  {
+   "no": 160,
+   "title": "平板上的簽名",
+   "keywords": "行動投保・定型化條款無效・10 天撤銷期・說明義務與損害",
+   "hook": "一台平板，六份投保文件，每一份都看得到保戶的簽名。",
+   "takeaways": [
+    "本案同意書約定「同一次簽名檔」用在所有投保文件，法院依民法第247條之1認定無效",
+    "本案保戶親簽要保書，契約成立；收到保單後10天內沒有異議或撤銷，法院據此認定保戶同意繳費2年",
+    "本案業務員違反說明義務，保戶請求懲罰性賠償，要先證明受有損害"
+   ],
+   "case": "臺灣高等法院臺中分院 114 年度保險上易字第 3 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2C114%2C%E4%BF%9D%E9%9A%AA%E4%B8%8A%E6%98%93%2C3%2C20260210%2C1",
+   "line": "保險理賠",
+   "date": "2026-12-10",
+   "img": "img/160.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122135043909373029",
+   "ig": "https://www.instagram.com/p/DgxSNyeExq_/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/DgxSPXoiZ5m"
+  },
   {
    "no": 159,
    "title": "租車的本票",
