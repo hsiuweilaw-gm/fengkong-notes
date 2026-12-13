@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-11",
- "count": 156,
+ "updated": "2026-12-12",
+ "count": 157,
  "episodes": [
+  {
+   "no": 162,
+   "title": "掃把柄的瘀青",
+   "keywords": "家長懲戒權・民法第1085條・刑事與民事證明標準",
+   "hook": "一支掃把柄，打在孩子的手臂上。",
+   "takeaways": [
+    "本案同住的家長主張懲戒權，法院看孩子年紀、成年人動手、工具與傷勢，認定超過合理管教",
+    "本案刑事判決無罪，民事用另一套證明標準",
+    "本案孩子的陳述，法院用鑑定和客觀紀錄一起看"
+   ],
+   "case": "臺灣高等法院 113 年度上易字第 893 號",
+   "judgment_url": "",
+   "line": "家長與孩子",
+   "date": "2026-12-12",
+   "img": "img/162.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122135322711373029",
+   "ig": "https://www.instagram.com/p/Dg2c7AJE-4j/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/Dg2c9JKibnj"
+  },
   {
    "no": 161,
    "title": "漏了三年八個月，本案同住的家人也拿到慰撫金",
