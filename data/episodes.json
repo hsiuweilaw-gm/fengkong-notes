@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-12",
- "count": 157,
+ "updated": "2026-12-13",
+ "count": 158,
  "episodes": [
+  {
+   "no": 163,
+   "title": "每月三千的調解",
+   "keywords": "調解筆錄・債務人異議之訴・清償",
+   "hook": "每個月10日前，給媽媽3,000元，一直給到媽媽過世那天。",
+   "takeaways": [
+    "本案調解筆錄寫明每月10日前給3,000元，媽媽拿它聲請扣薪、扣存款",
+    "本案兒子付的修繕、水電、房貸，法院認定是兒子自己的生活支出",
+    "本案筆錄沒有限制用途，媽媽怎麼用，法院說兒子「本無從過問」"
+   ],
+   "case": "臺灣桃園地方法院 115 年度簡上字第 56 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TYDV%2C115%2C%E7%B0%A1%E4%B8%8A%2C56%2C20260914%2C1",
+   "line": "生活與程序",
+   "date": "2026-12-13",
+   "img": "img/163.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122135461083373029",
+   "ig": "https://www.instagram.com/p/Dg5AsHxE4Jd/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/Dg5AteQidjc"
+  },
   {
    "no": 162,
    "title": "掃把柄的瘀青",
