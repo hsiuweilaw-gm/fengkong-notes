@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-13",
- "count": 158,
+ "updated": "2026-12-14",
+ "count": 159,
  "episodes": [
+  {
+   "no": 164,
+   "title": "區權會否決的斜坡",
+   "keywords": "無障礙合理調整・人格權・社區自治界線",
+   "hook": "社區外圍的人行道，一邊轉角有斜坡，另一邊和路面落差10到20公分。",
+   "takeaways": [
+    "本案區權會決議否決斜坡，法院認定構成間接歧視、侵害住戶的人格權",
+    "本案使用輪椅的住戶並非區權人，法院認為人格法益受同等保障",
+    "本案斜坡的施工範圍小、坡度合規、有補助，法院認定是合理調整"
+   ],
+   "case": "臺灣高等法院 114 年度上易字第 967 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2C114%2C%E4%B8%8A%E6%98%93%2C967%2C20260930%2C2",
+   "line": "生活與程序",
+   "date": "2026-12-14",
+   "img": "img/164.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122135616855373029",
+   "ig": "https://www.instagram.com/p/Dg7labTE8kK/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/Dg7lb5LidcJ"
+  },
   {
    "no": 163,
    "title": "每月三千的調解",
