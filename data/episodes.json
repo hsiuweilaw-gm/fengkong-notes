@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-14",
- "count": 159,
+ "updated": "2026-12-15",
+ "count": 160,
  "episodes": [
+  {
+   "no": 165,
+   "title": "植骨粉不賠",
+   "keywords": "醫療險附約・門診牙科手術除外條款・以本件條款為準",
+   "hook": "依保戶的說法：局部麻醉，切開翻瓣，填入骨粉和再生膜，再縫合，在牙醫診所門診完成。保戶拿著醫療險附約申請理賠，保險公司拒賠。",
+   "takeaways": [
+    "本件附約的牙科手術除外條款，法院認定只在門診做、沒有住院的牙科手術，依本件條款不在給付範圍",
+    "本案法院認為條款文義明確，用不到保險法第54條第2項後段的有利解釋",
+    "本案另外兩家公司的條款文字不同，法院不比照；行政函釋，法院說對法院沒有拘束力"
+   ],
+   "case": "臺灣臺北地方法院 115 年度保險小上字第 5 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2C115%2C%E4%BF%9D%E9%9A%AA%E5%B0%8F%E4%B8%8A%2C5%2C20260929%2C1",
+   "line": "保險理賠",
+   "date": "2026-12-15",
+   "img": "img/165.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122135782923373029",
+   "ig": "https://www.instagram.com/p/Dg-KPuZnyH_/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/Dg-KRZQCXHB"
+  },
   {
    "no": 164,
    "title": "區權會否決的斜坡",
