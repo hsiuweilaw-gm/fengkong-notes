@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-15",
- "count": 160,
+ "updated": "2026-12-16",
+ "count": 161,
  "episodes": [
+  {
+   "no": 166,
+   "title": "年終還是一個月",
+   "keywords": "年終獎金・勞務對價性與經常性給與・資遣費平均工資",
+   "hook": "「實拿六萬五如何？年終 還是一個月 但是看公司狀況 如果有賺錢我們再多發 如何？」",
+   "takeaways": [
+    "本案負責人說「年終 還是一個月」，法院從對話前後脈絡認定雙方約定每年至少1個月",
+    "本案107到110年度每次都發1個月，法院認定這筆年終有勞務對價性與經常性，屬於工資",
+    "本案年終屬於工資，要計入離職前6個月平均工資，公司短付了資遣費"
+   ],
+   "case": "臺灣臺北地方法院 115 年度勞簡上字第 16 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2C115%2C%E5%8B%9E%E7%B0%A1%E4%B8%8A%2C16%2C20261013%2C1",
+   "line": "生活與程序",
+   "date": "2026-12-16",
+   "img": "img/166.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122135917731373029",
+   "ig": "https://www.instagram.com/p/DhAvDwNk5s6/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/DhAvFKDiSYX"
+  },
   {
    "no": 165,
    "title": "植骨粉不賠",
