@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-16",
- "count": 161,
+ "updated": "2026-12-17",
+ "count": 162,
  "episodes": [
+  {
+   "no": 167,
+   "title": "違約金算到哪一天",
+   "keywords": "舊卡債逾期手續費・違約金酌減・利息 5 年與違約金 15 年時效",
+   "hook": "94年辦的一張信用卡，95年2月22日以後就沒再繳款，本金2萬5,600元。",
+   "takeaways": [
+    "本案契約的逾期手續費屬於違約金，法院認為和利息性質不同，可以一起請求",
+    "本案法院審酌利率水準、實際損害與金管會函令的發布時程，把100年4月1日以後的逾期手續費酌減到零",
+    "本案利息的時效是5年，違約金是15年，法院分開計算"
+   ],
+   "case": "臺灣臺北地方法院 115 年度簡上字第 29 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2C115%2C%E7%B0%A1%E4%B8%8A%2C29%2C20260930%2C1",
+   "line": "生活與程序",
+   "date": "2026-12-17",
+   "img": "img/167.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122136075543373029",
+   "ig": "https://www.instagram.com/p/DhDTyIUkwRv/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/DhDTz15iSdB"
+  },
   {
    "no": 166,
    "title": "年終還是一個月",
