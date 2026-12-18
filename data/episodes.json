@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-17",
- "count": 162,
+ "updated": "2026-12-18",
+ "count": 163,
  "episodes": [
+  {
+   "no": 168,
+   "title": "賠了二十年，這一段住院保險公司說沒有必要",
+   "keywords": "住院必要性・客觀標準・過去理賠",
+   "hook": "同一場車禍，保險公司答辯說，從93年到113年4月，已給付失能與住院保險金共2,629萬4,988元。113年9月起的半年住院，保險公司說，沒有住院的必要。",
+   "takeaways": [
+    "醫師診斷需要住院，醫囑有依據。",
+    "賠了二十年，已經形成共識。",
+    "只做日常復健，門診就能做。"
+   ],
+   "case": "臺灣高等法院 115 年度保險上易字第 13 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2C115%2C%E4%BF%9D%E9%9A%AA%E4%B8%8A%E6%98%93%2C13%2C20260724%2C1",
+   "line": "保險理賠",
+   "date": "2026-12-18",
+   "img": "img/168.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122136253359373029",
+   "ig": "https://www.instagram.com/p/DhF4qHBE-0n/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/DhF4rqlCc69"
+  },
   {
    "no": 167,
    "title": "違約金算到哪一天",
