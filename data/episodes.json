@@ -1,7 +1,45 @@
 {
- "updated": "2026-12-18",
- "count": 163,
+ "updated": "2026-12-20",
+ "count": 165,
  "episodes": [
+  {
+   "no": 170,
+   "title": "轉傳別人的病歷",
+   "keywords": "個資法第6條・第51條・隱私權",
+   "hook": "手機裡有一張別人的診斷證明，傳進群組只要兩秒。這兩秒可能同時牽涉個資法和民法。",
+   "takeaways": [
+    "別人的病歷，先當作不能轉傳的資料",
+    "適用個資法時，病歷沒有「理由正當就可以」的例外",
+    "自己的病歷被傳出去，先保存畫面"
+   ],
+   "case": "",
+   "judgment_url": "",
+   "line": "生活與程序",
+   "date": "2026-12-20",
+   "img": "img/170.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122136559701373029",
+   "ig": "https://www.instagram.com/p/DhLCKEVE9W8/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/DhLCM58CSx6"
+  },
+  {
+   "no": 169,
+   "title": "餵食的狗咬人",
+   "keywords": "狗咬傷路人・民法第184條第1項前段・民事訴訟法第222條第2項",
+   "hook": "一隻黑色土狗，用鍊繩綁在住家騎樓的柱子上，旁邊沒有人。",
+   "takeaways": [
+    "本案雙方不爭執：餵狗的人持續餵了一兩個月，是這隻狗的飼主",
+    "本案影像沒拍到狗咬到包包，法院用警詢、勘驗、照片認定包包受損",
+    "本案慰撫金8萬元，法院依個案事證判斷，不拿網路資料或其他案件比"
+   ],
+   "case": "臺灣高雄地方法院 115 年度簡上字第 5 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2C115%2C%E7%B0%A1%E4%B8%8A%2C5%2C20261016%2C1",
+   "line": "生活與程序",
+   "date": "2026-12-19",
+   "img": "img/169.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122136391599373029",
+   "ig": "https://www.instagram.com/p/DhIegAnk1hs/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/DhIejzLCSlT"
+  },
   {
    "no": 168,
    "title": "賠了二十年，這一段住院保險公司說沒有必要",
