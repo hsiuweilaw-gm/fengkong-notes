@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-20",
- "count": 165,
+ "updated": "2026-12-21",
+ "count": 166,
  "episodes": [
+  {
+   "no": 171,
+   "title": "收到扣薪命令沒有異議",
+   "keywords": "強制執行・移轉命令・第三人給付扣押款",
+   "hook": "法院的移轉命令送到一家公司：這位債務人每個月的報酬，三分之一移轉給一家銀行。",
+   "takeaways": [
+    "本案移轉命令送達公司後，債務人每月報酬的三分之一，依法移轉給銀行",
+    "本案公司沒有在法定期間內異議，銀行直接起訴公司，二審判公司再給付銀行18萬2,600元",
+    "本案一審只判一個月；二審調取公司申報的扣繳憑單，補判11個月"
+   ],
+   "case": "臺灣基隆地方法院 115 年度勞簡上字第 4 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KLDV%2C115%2C%E5%8B%9E%E7%B0%A1%E4%B8%8A%2C4%2C20261019%2C1",
+   "line": "生活與程序",
+   "date": "2026-12-21",
+   "img": "img/171.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122136707973373029",
+   "ig": "https://www.instagram.com/p/DhNnCW7EzVu/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/DhNnELHCcPY"
+  },
   {
    "no": 170,
    "title": "轉傳別人的病歷",
