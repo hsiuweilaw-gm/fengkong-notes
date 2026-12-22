@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-21",
- "count": 166,
+ "updated": "2026-12-22",
+ "count": 167,
  "episodes": [
+  {
+   "no": 172,
+   "title": "媽媽取消的附約",
+   "keywords": "要保人終止附約・被保險人同意・以本件保單與條款為準",
+   "hook": "88年，孩子還很小，媽媽以孩子為被保險人，買了一張終身壽險，附加幾張附約。",
+   "takeaways": [
+    "本件附約條款寫明要保人得以書面終止，法院認定媽媽以要保人身分取消，不需要被保險人同意",
+    "本案申請書上的被保險人、法定代理人簽名欄，法院認定是多功能表格的設計",
+    "本案投保時被保險人未滿7歲，書面同意由法定代理人代為；爸爸的同意，法院從長時間沒有反對等事實認定"
+   ],
+   "case": "臺灣高等法院臺中分院 115 年度保險上易字第 4 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2C115%2C%E4%BF%9D%E9%9A%AA%E4%B8%8A%E6%98%93%2C4%2C20261030%2C1",
+   "line": "保險理賠",
+   "date": "2026-12-22",
+   "img": "img/172.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122136857757373029",
+   "ig": "https://www.instagram.com/p/DhQL1Ofk4Ke/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/DhQL3aJiSDH"
+  },
   {
    "no": 171,
    "title": "收到扣薪命令沒有異議",
