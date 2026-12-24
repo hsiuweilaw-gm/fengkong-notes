@@ -1,7 +1,45 @@
 {
- "updated": "2026-12-22",
- "count": 167,
+ "updated": "2026-12-24",
+ "count": 169,
  "episodes": [
+  {
+   "no": 174,
+   "title": "地震補強借一樓",
+   "keywords": "公寓大廈修繕・容忍義務・類推適用・租金損失補償",
+   "hook": "113年4月3日那場強震過後，一棟7層樓公寓的外牆柱體龜裂，部分磁磚剝落。",
+   "takeaways": [
+    "本案修繕結構必須使用一樓，一樓要容忍，損失可以請求補償",
+    "本案大樓沒有管委會和管理負責人，法院類推適用第6條第2項",
+    "本案補償只算到竣工備查日，共113天"
+   ],
+   "case": "臺灣高等法院 115 年度上易字第 663 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2C115%2C%E4%B8%8A%E6%98%93%2C663%2C20261027%2C1",
+   "line": "生活與程序",
+   "date": "2026-12-24",
+   "img": "img/174.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122137154151373029",
+   "ig": "https://www.instagram.com/p/DhVVV9Hj6FO/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/DhVVXTSCVJ2"
+  },
+  {
+   "no": 173,
+   "title": "四份約聘",
+   "keywords": "特定性工作・定期契約・資遣費",
+   "hook": "勞工從111年9月5日受僱，先後簽了四份約聘契約。",
+   "takeaways": [
+    "本案法院先判斷約聘屬不屬於特定性工作，再看第9條第2項能不能適用",
+    "本案法院用契約前言、附表的服務內容和決標公告的履約期限，認定是特定性工作",
+    "本案契約期滿終止，不符合勞退條例第12條第1項的資遣費要件"
+   ],
+   "case": "臺灣桃園地方法院 115 年度勞簡上字第 2 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TYDV%2C115%2C%E5%8B%9E%E7%B0%A1%E4%B8%8A%2C2%2C20261027%2C1",
+   "line": "生活與程序",
+   "date": "2026-12-23",
+   "img": "img/173.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122137009335373029",
+   "ig": "https://www.instagram.com/p/DhS6YPmE-LB/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/DhS58gqicpt"
+  },
   {
    "no": 172,
    "title": "媽媽取消的附約",
