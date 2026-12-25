@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-24",
- "count": 169,
+ "updated": "2026-12-25",
+ "count": 170,
  "episodes": [
+  {
+   "no": 175,
+   "title": "自費的羊膜材料，醫囑寫「因病情需要」",
+   "keywords": "實支實付・醫療常規・條款文義",
+   "hook": "膝蓋受傷住院3天，做關節鏡手術。醫師用了兩項自費材料：含PRP成分的關節注射液，以及羊膜基質，共9萬5,000元。",
+   "takeaways": [
+    "用自費材料，是主治醫師基於病情的決定。",
+    "條款沒有排除，不能用事後鑑定加條件。",
+    "這兩項是保戶選擇的材料，不在實支實付範圍。"
+   ],
+   "case": "臺灣桃園地方法院 115 年度保險小上字第 2 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TYDV%2C115%2C%E4%BF%9D%E9%9A%AA%E5%B0%8F%E4%B8%8A%2C2%2C20261023%2C1",
+   "line": "保險理賠",
+   "date": "2026-12-25",
+   "img": "img/175.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122137303299373029",
+   "ig": "https://www.instagram.com/p/DhX7RCfmCLc/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/DhX7SyYCVLi"
+  },
   {
    "no": 174,
    "title": "地震補強借一樓",
