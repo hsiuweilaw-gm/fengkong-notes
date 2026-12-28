@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-25",
- "count": 170,
+ "updated": "2026-12-26",
+ "count": 171,
  "episodes": [
+  {
+   "no": 176,
+   "title": "退租點交單上的「等」字",
+   "keywords": "租屋退租・點交確認・修繕費折舊",
+   "hook": "退租那天，房東和房客在租約的空白處寫下確認事項，兩人都簽了名。",
+   "takeaways": [
+    "本案確認事項列舉後寫了「等」，法院難認雙方排除了其他毀損；清單沒列的，由房東舉證",
+    "本案地板只有廚房受損，法院沒有照整個客餐廳11坪重鋪的報價算",
+    "本案法院把材料和工資分開看，耐用年數表作為參考之一"
+   ],
+   "case": "臺灣新北地方法院 115 年度簡上字第 85 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2C115%2C%E7%B0%A1%E4%B8%8A%2C85%2C20261126%2C1",
+   "line": "生活與程序",
+   "date": "2026-12-26",
+   "img": "img/176.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122137468035373029",
+   "ig": "https://www.instagram.com/p/DhagOC1E3W7/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/DhagQR-CU0r"
+  },
   {
    "no": 175,
    "title": "自費的羊膜材料，醫囑寫「因病情需要」",
