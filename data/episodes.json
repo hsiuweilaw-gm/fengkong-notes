@@ -1,7 +1,45 @@
 {
- "updated": "2026-12-26",
- "count": 171,
+ "updated": "2026-12-28",
+ "count": 173,
  "episodes": [
+  {
+   "no": 178,
+   "title": "第一期惡性類癌",
+   "keywords": "重大疾病險・除外條款・以本件條款為準",
+   "hook": "診斷證明書上寫著「惡性」。",
+   "takeaways": [
+    "本件條款把「第一期惡性類癌」同時排除在重度與輕度癌症之外",
+    "本案疾病分類改了名稱，法院依醫院與專科學會的函文認定病灶相同",
+    "本案另一家的團體險賠了，法院認為只說明那家公司同意理賠"
+   ],
+   "case": "臺灣高等法院 115 年度保險上易字第 14 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2C115%2C%E4%BF%9D%E9%9A%AA%E4%B8%8A%E6%98%93%2C14%2C20261111%2C1",
+   "line": "保險理賠",
+   "date": "2026-12-28",
+   "img": "img/178.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122137814139373029",
+   "ig": "https://www.instagram.com/p/Dhfog24Ezc0/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/Dhfoi7rCZAr"
+  },
+  {
+   "no": 177,
+   "title": "預繳一年的家教費",
+   "keywords": "委任契約・隨時終止・預收學費返還",
+   "hook": "家教老師在 LINE 傳來三個方案：",
+   "takeaways": [
+    "本案法院以委任契約處理家教，家長可以依民法第549條第1項隨時終止",
+    "本案沒有書面契約，法院依時間順序比對 LINE，找出每筆匯款繳哪幾個月",
+    "本案沒上的課，法院按月、按比例算出要退22萬1,572元"
+   ],
+   "case": "臺灣彰化地方法院 114 年度簡上字第 80 號",
+   "judgment_url": "",
+   "line": "家長與孩子",
+   "date": "2026-12-27",
+   "img": "img/177.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122137643889373029",
+   "ig": "https://www.instagram.com/p/DhdDxyKExIK/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/DhdDz38ia0T"
+  },
   {
    "no": 176,
    "title": "退租點交單上的「等」字",
