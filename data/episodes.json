@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-28",
- "count": 173,
+ "updated": "2026-12-29",
+ "count": 174,
  "episodes": [
+  {
+   "no": 179,
+   "title": "兩份不同的第二頁",
+   "keywords": "僱傭或承攬・合約真正・銷售獎金",
+   "hook": "同一份契約書，同一頁，同一條，兩個版本。",
+   "takeaways": [
+    "本案固定上下班、受總經理指揮、按月領固定薪資，法院認定是僱傭",
+    "本案兩份契約書第2頁不同，法院不採公司那份",
+    "本案獎金公告沒有證照要求，沒有執照的同事也領過獎金"
+   ],
+   "case": "臺灣高等法院臺中分院 115 年度勞上易字第 14 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2C115%2C%E5%8B%9E%E4%B8%8A%E6%98%93%2C14%2C20261124%2C1",
+   "line": "職場",
+   "date": "2026-12-29",
+   "img": "img/179.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122137968843373029",
+   "ig": "https://www.instagram.com/p/DhiNZQXD1Kt/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/DhiNblGCW8E"
+  },
   {
    "no": 178,
    "title": "第一期惡性類癌",
