@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-29",
- "count": 174,
+ "updated": "2026-12-30",
+ "count": 175,
  "episodes": [
+  {
+   "no": 180,
+   "title": "住院121天，保險公司只賠32天",
+   "keywords": "住院日額・住院定義・以本件條款為準",
+   "hook": "住了121天，保險公司只賠32天。",
+   "takeaways": [
+    "本件附約把「住院」定義為經醫師診斷必須入住醫院、辦理住院並接受診療",
+    "本案二審依主治醫師與醫院的回覆，認定兩次住院都符合條款",
+    "本案住院121天、85天，保險公司只賠32天、21天，二審駁回上訴，維持一審判保險公司給付149萬4,000元"
+   ],
+   "case": "臺灣高等法院高雄分院 115 年度保險上易字第 3 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2C115%2C%E4%BF%9D%E9%9A%AA%E4%B8%8A%E6%98%93%2C3%2C20261120%2C1",
+   "line": "保險理賠",
+   "date": "2026-12-30",
+   "img": "img/180.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122138121087373029",
+   "ig": "https://www.instagram.com/p/DhkyKTOE9_c/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/DhkyL6HiZS5"
+  },
   {
    "no": 179,
    "title": "兩份不同的第二頁",
