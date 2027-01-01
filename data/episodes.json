@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-31",
- "count": 176,
+ "updated": "2027-01-01",
+ "count": 177,
  "episodes": [
+  {
+   "no": 182,
+   "title": "海芙刀算不算手術，處置費從哪一項賠",
+   "keywords": "實支實付・住院醫療費用・以本件條款為準",
+   "hook": "住院做了海芙刀，手術表上找不到這一項。",
+   "takeaways": [
+    "第10條和第11條可以分別適用。",
+    "保險公司以前就這樣賠過。",
+    "手術費只能走第11條。"
+   ],
+   "case": "臺灣新北地方法院 115 年度保險簡上字第 2 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2C115%2C%E4%BF%9D%E9%9A%AA%E7%B0%A1%E4%B8%8A%2C2%2C20261126%2C1",
+   "line": "保險理賠",
+   "date": "2027-01-01",
+   "img": "img/182.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122138420619373029",
+   "ig": "https://www.instagram.com/p/Dhp7wrJE5Fu/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/Dhp7zAyiWO-"
+  },
   {
    "no": 181,
    "title": "地下室漏水的房租",
