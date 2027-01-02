@@ -1,7 +1,26 @@
 {
- "updated": "2027-01-01",
- "count": 177,
+ "updated": "2027-01-02",
+ "count": 178,
  "episodes": [
+  {
+   "no": 183,
+   "title": "合約最後手寫「無重大事故」",
+   "keywords": "中古車買賣・保證品質・瑕疵擔保解約",
+   "hook": "合約最後一行，有一句手寫的字：「無重大事故」。",
+   "takeaways": [
+    "本案合約寫了現況交車，法院依第5條、手寫註記與簽約前對話，認定賣方保證過沒有重大事故",
+    "本案「重大事故」沒有定義，法院參考判決所引的經濟部應記載事項，再看兩份鑑定",
+    "本案賣方說自己不知道車況，法院說瑕疵擔保不以有過失為必要"
+   ],
+   "case": "臺灣桃園地方法院 114 年度簡上字第 90 號",
+   "judgment_url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TYDV%2C114%2C%E7%B0%A1%E4%B8%8A%2C90%2C20261117%2C1",
+   "line": "生活與程序",
+   "date": "2027-01-02",
+   "img": "img/183.jpg",
+   "fb": "https://www.facebook.com/122107634937373029/posts/122138569437373029",
+   "ig": "https://www.instagram.com/p/DhsgjMok_mK/",
+   "th": "https://www.threads.com/@hsiuwei0101/post/DhsglW7CXoF"
+  },
   {
    "no": 182,
    "title": "海芙刀算不算手術，處置費從哪一項賠",
